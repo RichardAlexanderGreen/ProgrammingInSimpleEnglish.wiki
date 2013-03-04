@@ -1,4 +1,5 @@
-A programming language is a set of coordinated notations.
+# A programming language is a set of coordinated notations.
+
 The Hum Programming Language has:
 * a notation for [[plans]]
 * a notation for [[procedures]]
@@ -9,6 +10,7 @@ The Hum Programming Language has:
 * a notation for [[temporal data]]
 * a notation for [[statistical distributions]]
 
+## History
 Early programming languages were based on notations derived from algebra. (example: ForTran) These langauges were designed to communicate concepts and procedures for arithmetic computations in a area of mathematics known as [numerical analysis](http://en.wikipedia.org/wiki/Numerical_analysis). These languages typically contained at least three notations:
 
 1. a notation for procedures
