@@ -1,0 +1,2 @@
+Every programming language has some notation or convention for _identifying_ nouns.
+Almost every programming language has a notation or a convention for defining the expected _content_ of a variable. Variables are the _nouns_ of programming languages.
