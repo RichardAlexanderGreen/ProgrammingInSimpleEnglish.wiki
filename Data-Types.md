@@ -1,3 +1,5 @@
-Historically, data types were calculation-oriented categories including integer, float, double. A noun indicated one of those types. It might also indicate an array - a built-in structural type with language-level accessors (getters and setters of elements).
+Historically, data types were calculation-oriented categories including integer, float, double. A [[noun]] indicated one of those types. It might also indicate an array - a built-in structural type with language-level accessors (getters and setters of elements).
 
-In the Hum Programming Framework, [[arithmetic]] always involves [[measurements]]. Internal implementation is irrelevant in the business domain. The domain`s semantics prevail. Other datatypes include [[identity]], [[date-time]], [[string]], [[text]], [[category]], and [[distribution]]. A collection is either a [[set]], or a [[list]]. 
+In the Hum Programming Framework, [[arithmetic]] always involves [[measurements]]. In a business context, there is no such thing as a abstract number. Numbers always represent measures of various kinds. A collection is either a [[set]], or a [[list]].  Other datatypes include [[identity]], [[date-time]], [[string]], [[category]].  
+
+A Hum ontology usually includes a base business vocabulary with predefined nouns including [[person]], [[organization]], [[party]], [[account]], [[location]], [[part]], [[material]], [[inventory]], [[job-ticket]], [[client]], [[worker]], [[agent]].
