@@ -1,0 +1,3 @@
+Historically, data types were calculation-oriented categories including integer, float, double. A noun indicated one of those types. It might also indicate an array - a built-in structural type with language-level accessors (getters and setters of elements).
+
+In the Hum Programming Framework, [[arithmetic]] always involves [[measurements]]. Internal implementation is irrelevant in the business domain. The domain`s semantics prevail. Other datatypes include [[identity]], [[date-time]], [[string]], [[text]], [[category]], and [[distribution]]. A collection is either a [[set]], or a [[list]]. 
