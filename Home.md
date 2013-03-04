@@ -1,1 +1,1 @@
-# Welcome to the "Programming In Simple English" wiki!
+Welcome to the "Programming In Simple English" wiki!
