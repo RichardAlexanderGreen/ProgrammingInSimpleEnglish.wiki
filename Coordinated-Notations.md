@@ -1,4 +1,4 @@
-# A programming language is a set of coordinated notations.
+A programming language is a set of coordinated notations.
 
 The Hum Programming Language has:
 * a notation for [[plans]]
