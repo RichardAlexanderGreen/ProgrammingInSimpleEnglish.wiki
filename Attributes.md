@@ -1,0 +1,1 @@
+A noun is an entity if it has attributes. Otherwise it is generally an attribute of some entity in the current context. The compiler [[critic]] will flag attributes whose entity is not obvious. Attributes are assigned values at run-time for the current [[context]]. Those values are recorded on a [[blackboard]] so that statements, dialogs, and views may execute with those values. 
