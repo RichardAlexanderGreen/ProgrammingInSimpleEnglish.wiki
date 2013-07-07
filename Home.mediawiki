@@ -1,6 +1,10 @@
 Welcome to the "Programming In Simple English" wiki!
 
-Motivation: Many years ago I took on the goal of making it possible to write programs in natural language. My first attempts failed for reasons I will discuss on another page. But eventually I succeeded and created a programming framework (currently called Hum Programming Framework - for a language I call Hum). 
+Motivation: Many years ago I took on the goal of making it possible to write programs in natural language. My first attempts failed for reasons I will discuss on another page. But eventually I succeeded and created a programming framework (currently called Hum Programming Framework - for a language I call Hum) which is suitable for programming business applications. 
+
+Slogan: 
+<br/>If you want to program a computer, use a computer programming language. 
+<br/>If you want to program a business, use a business programming language.
 
 Purpose: This wiki has two purposes:
 <ol>
