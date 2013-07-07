@@ -4,4 +4,4 @@ Motivation: Many years ago I took on the goal of making it possible to write pro
 
 Purpose: This wiki has two purposes:
 1. To document Hum.
-2. To provide a tutorial using Hum to teach fundamental programming concepts.
+1. To provide a tutorial using Hum to teach fundamental programming concepts.
