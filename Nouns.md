@@ -1,4 +1,4 @@
-Every programming language has some notation or convention for _indicating_ tokens that whose content is variable. In programming parlance, such tokens are called _variables_.
+Every programming language has some notation or convention for _indicating_ tokens whose content is variable. In programming parlance, such tokens are called _variables_.
 Variables are the _nouns_ of programming languages.
 Almost every programming language has a notation or a convention for defining the expected [[content]] of a variable. 
 
