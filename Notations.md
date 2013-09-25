@@ -1,4 +1,4 @@
-A notation is a means for **representing knowledge.**
+A notation is a means for **representing knowledge.**  
 Business programming requires notations for
 
 **Process Knowledge**
