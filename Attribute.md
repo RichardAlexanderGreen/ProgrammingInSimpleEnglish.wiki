@@ -1,5 +1,6 @@
-An attribute is a noun that describes an entity. 
+An attribute is a noun that describes an [[entity]]. 
 A noun used as an attribute can also reference another entity that has attributes of its own.
+An attribute`s value may also be a string, text, [[measure]], or [[time-stamp]].
 For example:
 ```
 Dictionary: Oven vocabulary.
