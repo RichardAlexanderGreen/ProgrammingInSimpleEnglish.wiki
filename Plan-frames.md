@@ -16,7 +16,7 @@ The preconditions in a plan frame may be empty when there are none. The goal is 
 If a precondition may be assumed to be true, an "[ASSUMED]" annotation should be appended  to the statement.
 In the following example, the preconditions are assumed.
  
-'''hum
+```hum
 Goal: Oven is preheated to recipe`s bake-temperature.
 Preconditions:
 . Oven is clean.
@@ -24,4 +24,4 @@ Preconditions:
 Action:
 . Cook: Set oven-temperature to recipe`s bake-temperature.
 . Cook: Turn oven on.
-'''
+```
