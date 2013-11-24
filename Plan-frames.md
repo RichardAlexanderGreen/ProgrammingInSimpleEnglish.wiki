@@ -18,8 +18,8 @@ In the following example, the preconditions are assumed.
  
     Goal: Oven is preheated to recipe`s bake-temperature.
     Preconditions:
-    . Oven is clean.
-    . Oven is empty.
+    . Oven is clean. [assumed]
+    . Oven is empty. [assumed]
     Action:
     . Cook: Set oven-temperature to recipe`s bake-temperature.
     . Cook: Turn oven on.  
