@@ -8,7 +8,7 @@ A plan frame (goal frame) looks like this:
     . Cook: Place cake pan in oven and bake for the recipe`s bake-time.  
  
 
-The _actions_ in a plan frame may be empty when the frame merely serves to provide a summary name for a goal or state. The goal is achieved without need for a transitional [[action]] as soon as all of the preconditions are met.
+The _action statements_ in a plan frame may be empty when the frame merely serves to provide a summary name for a goal or state. The goal is achieved without need for a transitional [[action]] as soon as all of the preconditions are met.
 
 The preconditions in a plan frame may be empty when there are none. The goal is met after the actions have been performed.
 
