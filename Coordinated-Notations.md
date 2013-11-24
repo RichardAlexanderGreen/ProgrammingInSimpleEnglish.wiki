@@ -1,12 +1,12 @@
-A programming language is a set of coordinated notations.
+A programming language is a set of coordinated notations ([[frames]]).
 
 The Hum Programming Language has:
-* a notation for [[plans]]
-* a notation for [[procedures]]
-* a notation for [[dictionaries]]
-* a notation for [[dialogs]]
-* a notation for [[views]]
-* a notation for [[messages]]
-* a notation for [[temporal data]]
-* a notation for [[statistical distributions]]
+* a notation for [[plans]] -- [[plan frames]]
+* a notation for [[procedures]] -- [[role action frames]]
+* a notation for [[dictionaries]] -- [[dictionary frames]]
+* a notation for [[dialogs]] -- [[dialog frames]]
+* a notation for [[views]] -- [[view frames]]
+* a notation for [[messages]] -- [[json messages]]
+* a notation for [[temporal data]] -- [[world-base quads]]
+* a notation for [[statistical distributions]] -- [[distribution annotations]]
 
