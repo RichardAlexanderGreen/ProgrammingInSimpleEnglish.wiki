@@ -1,4 +1,4 @@
-An entity is a thing that has a unique [[identity]]. Entities can be counted. An entity has one or more [[attribute]]s.
+An entity is a thing that has a unique [[identity]]. Entities can be counted. An entity has one or more [[attributes]].
 
 A word is a noun if it is defined in a [[dictionary frame]].
 If it is given attributes in one or more dictionary frames, it is an entity.
