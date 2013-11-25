@@ -18,7 +18,9 @@ Outline Mark-Up:  (outlines are indicated by a line that begins with a specific 
 
 - a bullet at first level of outline
 -- a bullet at second level of outline -- an so on up to 5 levels 
---- a bullet at third level of outline -- note that a line that begins with three underscores (___) indicates a horizontal rule (or a splitter)
+--- a bullet at third level of outline 
+
+Note that a line that begins with three underscores (___) indicates a horizontal rule (or a splitter).
 
 # a numbered outlline - first level
 ## a numbered outline - second level -- and so on up to 5 levels.
@@ -33,10 +35,12 @@ Text Emphasis:
 Widget Mark-Up:
  [widget] -- a widget is enclosed in square brackets. Widgets are used in interactive contexts.
  [[button]] -- a button is a widget. The dialog speech-act intended must be defined in a following instruction.
- [a] -- a widget containing a single character indicates a check-box. The intended action must be defined in a following instruction.
+ [a] -- a widget containing a single character indicates a check-box. 
+        The intended action must be defined in a following instruction.
  (a) -- a radio button. Then intended action must be defined in a following instruction.
  [type: string ] -- The type indicates the rendering intended. 
-                          Example: [range: utilization ] might render as a meter, or bar, or spinner, depending on the rendering engine and its style rules.
+                    Example: [range: utilization ] might render as a meter, or bar, or spinner, 
+                    depending on the rendering engine and its style rules.
 
 Widget Actions:
   [attribute] -- The widget names an attribute. The current value (if any) of the attribute is rendered.
@@ -46,7 +50,7 @@ Widget Actions:
   [page: title] -- The internal page with the given title is linked.
   [link: blah blah | URI ] -- "blah blah" is displayed. The URI links to an external resource.
   [pane: title] -- The Hum view frame with the matching title will be rendered at this position. 
-                        More elaborate layouts are achieved by placing panes within panes.
+                   More elaborate layouts are achieved by placing panes within panes.
 
 Tables:  (These are used to list the content of an entity's collection attributes.)
 
