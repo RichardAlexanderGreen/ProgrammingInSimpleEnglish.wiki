@@ -62,13 +62,13 @@ Tables:  (These are used to list the content of an entity's collection attribute
 
 
 %%%%%%%%%%%%%%% Summary %%%%%%%%%%%%%%%%%%%%%%%%%%
-	 . Known widget types include 
-	 . . [page:  TITLE ] -- Link to local page (a la wiki)
-	 . . [link: TITLE | URL] -- Link to a remote page given by the URL/URI
-	 . . [pane: TITLE] -- Insert given pane
-	 . . [range: LB - UB ] -- Provide a slider or similar device on input; a progress bar on output.
-	 . Attribute types with specific rendering should eventually include 
-	 . . [category] [text] [date] [email] -- HTML5 can handle directly
-	 . . [measure] -- accept and validate quantity, unit-of-measure, plus-or-minus
-	 . . [collection -- display a table? (default rendering or ???
+ . Known widget types include 
+ . . [page:  TITLE ] -- Link to local page (a la wiki)
+ . . [link: TITLE | URL] -- Link to a remote page given by the URL/URI
+ . . [pane: TITLE] -- Insert given pane
+ . . [range: LB - UB ] -- Provide a slider or similar device on input; a progress bar on output.
+ . Attribute types with specific rendering should eventually include 
+ . . [category] [text] [date] [email] -- HTML5 can handle directly
+ . . [measure] -- accept and validate quantity, unit-of-measure, plus-or-minus
+ . . [collection -- display a table? (default rendering or ???
 ```
