@@ -1,0 +1,1 @@
+The program code for a Hum application is seen in code frames that are collected into a single file which we call an "ontology". The ontology is a namespace in the sense that statements share a dictionary and frames may refer to any other frames in the ontology in a simple way without the need for "include" statements. 
