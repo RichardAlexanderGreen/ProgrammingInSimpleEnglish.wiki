@@ -5,4 +5,4 @@ In the Hum Programming Language the different notations are used in different ki
 * [[role action frames]] provide a notation for [[procedures]] to be performed by _actors_ assigned to _roles_. 
 * [[dictionary frames]] provide a notation to identify a noun as an [[entity]], [[attribute]], [[category]], or [[subtype]]. 
 * [[dialog frames]] provide notation for defining dialog [[vignettes]] (stimulus-response productions)  
-* [[view frames]] provide a [[markdown]] notation for describing [[views]] (screen layouts)
+* [[view frames]] provide a [[markup]] notation for describing [[views]] (screen layouts)
