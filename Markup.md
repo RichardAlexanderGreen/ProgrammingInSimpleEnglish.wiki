@@ -37,7 +37,7 @@ Widget Mark-Up:
  [[button]] -- a button is a widget. The dialog speech-act intended must be defined in a following instruction.
  [a] -- a widget containing a single character indicates a check-box. 
         The intended action must be defined in a following instruction.
- (a) -- a radio button. Then intended action must be defined in a following instruction.
+ (a) -- a radio button. The intended action must be defined in a following instruction.
  [type: string ] -- The type indicates the rendering intended. 
                     Example: [range: utilization ] might render as a meter, or bar, or spinner, 
                     depending on the rendering engine and its style rules.
