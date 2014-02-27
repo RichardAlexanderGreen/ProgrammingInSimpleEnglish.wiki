@@ -1,4 +1,4 @@
 The [[Programmers Assistant]] has a component which we call the Critic (Code Critic). 
 When source code is changed, the Critic analyzes the current frame with the current ontology and flags any situations that are problematic. 
 
-For example, if a statement in the current frame is associated with a [[graph cycle]] in one of the ontology diagrams, the critic will make some complaint. 
+For example, if a statement in the current frame is associated with a [[graph cycle]] in one of the ontology diagrams, the critic will make some complaint. If a statement has no known nouns, the critic will give a warning. If a noun in an instruction in an action block has no antecedent in the action, there is no obvious way to give it a value, and the critic will give a warning. If a noun in a precondition has no antecedent in the goal statement, the critic will give a warning. 
