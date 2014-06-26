@@ -8,5 +8,6 @@ This phrase expresses a desired quality of programming tools. The basic idea is 
 
 Another way of thinking about WYSIWYG: The statement directly expresses the desired result.
 There are two related concepts:
+
 1. Declarative Programming
-1. Programming By Example 
+2. Programming By Example 
