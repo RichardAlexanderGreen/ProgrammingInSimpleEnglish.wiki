@@ -2,7 +2,9 @@
 
 Someday, in the future, we will not program automated systems. We will advise them.
 
-Our (programming) profession is slowly moving from specifying 'how' things are done to specifying 'what' is to be done. While there will continue, for some time, to be a place for lower-level programming, we will gradually move from specifying 'how' to 'what' and eventually to 'why'.
+Our (software) profession is slowly moving from specifying 'how' things are done to specifying 'what' is to be done. While there will continue, for some time, to be a place for lower-level programming, we will gradually move from specifying 'how' to 'what' and eventually to 'why'.
+
+This page is intended to help the reader understand how our industry might evolve to reach a future where software engineers are engaged in 'advising' rather than 'programming' software systems. 
 
 ### Automated Programming
 
@@ -28,3 +30,4 @@ Two exceptions to the tyranny of algebra were COBOL and Smalltalk. COBOL was ori
 
 To better express 'what' and 'why' over 'how' we need appropriate notations. While algebra may be concise (terse), the terseness places unnecessary ergonomic loads on the human reader. There are some simple tricks that allow us to base these notations on [[English]] syntax rather than Algebraic syntax. Writing programs in [[English]] should reduce the time required for future readers to understand the original author`s intent. This should reduce the difficulty of maintaining systems and reduce the time required to learn a software technology.
 
+** CAUTION ** -- Just because a program looks like English does not mean that the interpreter 'understands' natural language. People who have no experience writing domain-specific languages sometimes say that there is no way to write unambiguous statements using English syntax. They are confusing the task of understanding natural language with the task of interpreting an artificial language that happens to look like natural language.
