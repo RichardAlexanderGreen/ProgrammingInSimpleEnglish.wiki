@@ -14,5 +14,8 @@ A sequence of instructions is the solution to a problem. It describes the 'how' 
 
 If we think carefully about the process that leads to a specific sequence of instructions, we realize that each instruction satisfies a prerequisite subgoal which must be met before a another subgoal or final goal can be produced. Procedural language was designed to express 'how' rather than 'what' or 'how'. 
 
-### The tyranny of algebra.
+### The Tyranny of Algebra.
 
+Programming culture is dominated by people whose interest is in computation rather than communication and collaboration. Historically, programming language evolution emphasizes computer programming languages based on algebraic syntax rather than English syntax (natural language syntax). 
+
+The major exceptions to this rule were COBOL and Smalltalk. COBOL was originally designed around the need for unit-record processing and self-documenting code. The COBOL run-time embedded the knowledge needed to operate unit-record peripherals (input-output devices). Smalltalk syntax enables children (who have not yet learned algebra) to write programs. 
