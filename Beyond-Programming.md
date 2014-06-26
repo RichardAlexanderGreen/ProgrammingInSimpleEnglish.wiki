@@ -2,7 +2,7 @@
 
 Someday, in the future, we will not program automated systems. We will advise them.
 
-Our (programming) profession is slowly moving from specifying 'how' things are done to specifying 'what' is to be done. While there will continue for some time to be a place for lower-level programming, we will gradually move from specifying 'how' to 'what' and eventually to 'why'.
+Our (programming) profession is slowly moving from specifying 'how' things are done to specifying 'what' is to be done. While there will continue, for some time, to be a place for lower-level programming, we will gradually move from specifying 'how' to 'what' and eventually to 'why'.
 
 ### Automated Programming
 
