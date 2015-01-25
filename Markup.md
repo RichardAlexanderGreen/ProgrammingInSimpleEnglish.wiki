@@ -70,5 +70,5 @@ Tables:  (These are used to list the content of an entity's collection attribute
  . Attribute types with specific rendering should eventually include 
  . . [category] [text] [date] [email] -- HTML5 can handle directly
  . . [measure] -- accept and validate quantity, unit-of-measure, plus-or-minus
- . . [collection -- display a table? (default rendering or ???
+ . . [collection] -- display a table (attrubutes are ordered as seen in Dictionary statements)
 ```
