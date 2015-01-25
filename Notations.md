@@ -1,3 +1,5 @@
+A programming language is a set of coordinated notations.
+
 A notation is a means for **representing knowledge.**  
 Business programming requires notations for
 
