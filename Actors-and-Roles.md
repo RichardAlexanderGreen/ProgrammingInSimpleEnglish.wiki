@@ -1,0 +1,1 @@
+When an actor "checks-in" with the run-time dispatcher, it identifies the roles that it knows. When a running plan requires some action to be performed, the dispatcher selects an actor than knows that role, and therefore, knows how to perform that action. 
