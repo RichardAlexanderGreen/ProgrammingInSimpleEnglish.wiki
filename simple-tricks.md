@@ -9,7 +9,6 @@ Hum statements differ from written [[English]] in several ways:
 * In written English, the entity instance to which a noun refers may be changed by inserting an adjective in front of the noun. In English, you can say: 'Replace the prior address with the new address.' In Hum, you need to use hyphenated nouns instead, and say: 'Replace the prior-address with the new-address.' 
 * In written English, a comment (some words placed between parentheses) adds information that may alter the way that the human reader interprets a statement. In Hum, a comment is treated like 'documentation' in a computer program. The contents of the comment are ignored.
 * In written English, punctuation may change how a statement is interpreted. In Hum statements, only parentheses, periods, and colons matter. A statement must end with a period. Colons are used to indicate sections of a program frame or conditional execution in a procedure. Parentheses allow you to insert comments. Words may be hyphenated, but dashes (hyphens by themselves) have no meaning. You may use other special characters (~!@#$%^&*`-=:'"|\<>?) in any way you wish. 
-* Note: Quoted strings have no meaning in Hum. String constants are not currently part of the statement syntax. However, string constants may be added in the future. 
 
 ### Translation to Other Programming Languages
 
@@ -17,6 +16,6 @@ It may help some readers to know how a Hum action statement is translated to som
 
 `Replace customer billing-address with new-billing-address.`
 
-might be translated to
+might be translated to this method call
 
 `replaceCustomerBillingAddressWithNewBillingAddress( customer, billingAddress, newBillingAddress );`
