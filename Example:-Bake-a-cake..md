@@ -1,5 +1,7 @@
 This example shows the Hum frames for baking a cake.
 
+We start out with the root of the plan.
+
     ===
     Goal: Bake a cake per recipe.
     Preconditions:
