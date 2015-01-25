@@ -14,13 +14,13 @@ At the lowest level, the instructions for a programmable calculator (a binary co
 
 ### Automation - Automated Programming Assistants
 
-Over time, we (programmers) have added more and more capability to our automated assistants. These assistants include assemblers, compilers, interpreters, linkers, operating systems, and user interface frameworks. Basically, we have been building more and more programming knowledge into those assistants. As the assistants become 'smarter', our programming work-load is gradually reduced. We are more frequently able to specify 'what' we want done and can leave the 'how' to the assistant.
+Over time, we (programmers) have added more and more capability to our automated assistants. These assistants include assemblers, compilers, interpreters, code critics, linkers, operating systems, and user interface frameworks. Basically, we have been building more and more programming knowledge into those assistants. As the assistants become 'smarter', our programming work-load is gradually reduced. We are more frequently able to specify 'what' we want done and can leave the 'how' to the assistant.
 
 ### What is behind the arrow?
 
 A sequence of instructions is the solution to a problem. It describes the 'how' but sometimes does not describe the 'what'. The sequence, in itself, does not represent the problem or goal. When program documentation is poor, incomplete, or lost, programmers all too frequently need to discover the purpose of a set of programs by reading the code and thereby intuiting the original intent. This process is euphemistically called 'design discovery'. 
 
-If we think carefully about the process that leads to a specific sequence of instructions, we realize that each instruction satisfies a prerequisite subgoal which must be met before a another subgoal or final goal can be produced. Procedural language was designed to express 'how' rather than 'what' or 'how'. 
+If we think carefully about the process that leads to a specific sequence of instructions, we realize that each instruction satisfies a prerequisite subgoal which must be met before a another subgoal or final goal can be produced. Procedural language was designed to express 'how' rather than 'what' or 'when'. 
 
 ### The Tyranny of Algebra.
 
@@ -28,5 +28,5 @@ Programming culture is dominated by people whose interest is in computation rath
 
 Two exceptions to the tyranny of algebra were COBOL and Smalltalk. COBOL was originally designed around the need for unit-record processing and self-documenting code. The COBOL run-time embedded the knowledge needed to operate unit-record peripherals (input-output devices). Smalltalk syntax enabled children (who have not yet learned algebra) to write programs. These languages emphasize communication and clarity over concision and formula.
 
-To better express 'what' and 'why' over 'how' we need appropriate notations. While algebra may be concise (terse), the terseness places unnecessary ergonomic loads on the human reader. There are some [[simple tricks]] that allow us to base these notations on [[English]] syntax rather than Algebraic syntax. Writing programs in [[English]] should reduce the time required for future readers to understand the original author`s intent. This should reduce the difficulty of maintaining systems and reduce the time required to learn a software technology.
+To better express 'what' and 'why' over 'how' we need appropriate notations. While algebra may be concise (terse), the terseness places unnecessary cognitive loads on the human reader. There are some [[simple tricks]] that allow us to base these notations on [[English]] syntax rather than Algebraic syntax. Writing programs in [[English]] should reduce the time required for future readers to understand the original author`s intent. This should reduce the difficulty of maintaining systems and reduce the time required to learn a software technology.
 
