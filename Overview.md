@@ -1,5 +1,5 @@
 * A _written language_ is a medium that is meant to communicate a set of concepts and requests to an _actor_.
-* A _programming language_ is a set of coordinated _notations_.
+* A _programming language_ is a set of coordinated _notations_. Each notation ~speaks~ to a different actor. However, the actors are also coordinated in some way.
 * A _computer programming language_ is designed to communicate with a kind of programmable calculator.
 * A _programming framework_ includes program libraries, a development environment, and a run-time environment.
 * A _business programming framework_ is designed to coordinate the activities of a group of _collaborating agents_.
