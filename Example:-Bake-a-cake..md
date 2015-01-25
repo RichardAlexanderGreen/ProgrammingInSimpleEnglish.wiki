@@ -10,3 +10,15 @@ We start out with the root of the plan.
     Action:
     . Baker: Bake bake-pan in the oven per recipe.
     ===
+
+Then we define plans for the preconditions until we have a complete plan.
+
+    ===
+    Goal: Oven is preheated per recipe.
+    Preconditions:
+    . Oven is cleared out.
+    . Oven is on.
+    . Oven temperature is set per recipe.
+    Action:
+    . Timer: Wait 5 minutes.
+    ===
