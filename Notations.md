@@ -4,11 +4,12 @@ Business programming requires notations for
 **Process Knowledge**
 * plans 
 * procedures
-* protocols & dialogs 
+* protocols (a formalized set of dialogs) 
 
 **User Interface**
-* views, forms, documents
+* views, forms, documents (mark-up)
+* dialogs
 
 **Schema**
-* nouns: entities, supertypes, attributes, categories 
+* nouns: entities, supertypes, attributes, categories, synonyms 
 * data in transit
