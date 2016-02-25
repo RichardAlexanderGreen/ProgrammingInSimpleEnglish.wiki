@@ -8,4 +8,4 @@ Most of these business actors perform in multiple business roles. We borrow the 
 
 Most of these actors are also acting on behalf of some organization. So the term 'agent' is also applicable. 
 
-Actors may be humans, robots, automation, or some combination. The Hum programming language is simultaneously human-readable and machine-readable. So, a message requesting a business 'action' can be understood by the actor regardless of the implementation.
+Actors may be humans, robots, automation, business-services, or some combination. The Hum programming language is simultaneously human-readable and machine-readable. So, a message requesting a business 'action' can be understood by the actor regardless of the implementation.
