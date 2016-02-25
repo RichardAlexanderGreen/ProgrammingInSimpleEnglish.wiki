@@ -11,4 +11,4 @@ A measurement contains a quantity and a [[unit-of-measure]].
 When measurements are involved in computations, a proper calculator (actor) must track the precision to avoid producing results with spurious precision. Curiously, existing programming frameworks do not track precision and results are often displayed with ludicrously inaccurate spurious precision.
 
 The Hum programming language expects numbers (when given) to be followed by a [[unit-of-measure]].
-The Hum run-time "Calculator" tracks precision and avoids presenting results with spurious precision.
+The Hum run-time "[[Calculator]]" tracks precision and avoids presenting results with spurious precision.
