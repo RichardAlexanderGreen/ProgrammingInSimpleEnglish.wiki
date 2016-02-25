@@ -13,4 +13,4 @@ There are two related concepts:
 
 Hum uses a wiki-style markup notation as a compromise.
 [[Hum markup]] is used to style text in [[Vignette]] responses (in Hum [[Dialog frames]]).
-The Hum wiki-style markup is extended to express widgets in Hum [[View frames]].
+The Hum wiki-style markup is extended to indicate [[widgets]] in Hum [[View frames]].
